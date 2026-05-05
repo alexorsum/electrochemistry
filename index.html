@@ -1,0 +1,1789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Organic Chemistry Study Guide | Regents Chemistry Unit 14</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<style>
+:root {
+  --bg: #faf9f7;
+  --surface: #ffffff;
+  --surface-alt: #f3f1ee;
+  --border: #e2dfd9;
+  --text: #1a1a18;
+  --text-secondary: #5a584f;
+  --accent: #2563eb;
+  --accent-light: #eff4ff;
+  --accent-dark: #1e40af;
+  --green: #16a34a;
+  --green-light: #f0fdf4;
+  --orange: #ea580c;
+  --orange-light: #fff7ed;
+  --red: #dc2626;
+  --red-light: #fef2f2;
+  --purple: #7c3aed;
+  --purple-light: #f5f3ff;
+  --teal: #0d9488;
+  --teal-light: #f0fdfa;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+/* ── HERO ── */
+.hero {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #16a34a 100%);
+  color: white; padding: 60px 24px 50px; text-align: center;
+  position: relative; overflow: hidden;
+}
+.hero::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  opacity: 0.5;
+}
+.hero h1 { font-family: 'Instrument Serif', serif; font-size: 3em; font-weight: 400;
+  margin-bottom: 8px; position: relative; letter-spacing: -0.02em; }
+.hero .subtitle { font-size: 1.1em; opacity: 0.85; position: relative; }
+.hero .badge { display: inline-block; background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px); padding: 6px 16px; border-radius: 20px;
+  font-size: 0.8em; margin-top: 18px; position: relative;
+  border: 1px solid rgba(255,255,255,0.2); }
+
+/* ── TABLE OF CONTENTS ── */
+.toc { background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  padding: 24px 28px; margin: -30px auto 32px; max-width: 840px;
+  position: relative; z-index: 2; box-shadow: 0 4px 24px rgba(0,0,0,0.06); }
+.toc h3 { font-size: 0.75em; text-transform: uppercase; letter-spacing: 0.1em;
+  color: var(--text-secondary); margin-bottom: 12px; }
+.toc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 6px; }
+.toc a { display: block; padding: 7px 10px; border-radius: 6px; text-decoration: none;
+  color: var(--text); font-size: 0.88em; transition: all 0.15s; font-weight: 500; }
+.toc a:hover { background: var(--accent-light); color: var(--accent); }
+.toc a .num { color: var(--accent); font-weight: 700; margin-right: 6px;
+  font-family: 'JetBrains Mono', monospace; font-size: 0.85em; }
+
+/* ── UNIT HEADERS ── */
+.unit { margin-bottom: 44px; scroll-margin-top: 20px; }
+.unit-header { padding: 14px 20px; border-radius: 10px; margin-bottom: 20px;
+  font-family: 'Instrument Serif', serif; font-size: 1.6em; font-weight: 400;
+  display: flex; align-items: center; gap: 12px; }
+.unit-header .icon { font-size: 1.2em; }
+.u-blue { background: linear-gradient(135deg, #dbeafe, #eff6ff); color: #1e40af; border-left: 4px solid #2563eb; }
+.u-green { background: linear-gradient(135deg, #dcfce7, #f0fdf4); color: #166534; border-left: 4px solid #16a34a; }
+.u-purple { background: linear-gradient(135deg, #ede9fe, #f5f3ff); color: #5b21b6; border-left: 4px solid #7c3aed; }
+.u-orange { background: linear-gradient(135deg, #ffedd5, #fff7ed); color: #9a3412; border-left: 4px solid #ea580c; }
+.u-teal { background: linear-gradient(135deg, #ccfbf1, #f0fdfa); color: #115e59; border-left: 4px solid #0d9488; }
+.u-red { background: linear-gradient(135deg, #fee2e2, #fef2f2); color: #991b1b; border-left: 4px solid #dc2626; }
+
+/* ── SECTION TITLES ── */
+h3.section-title { font-size: 1.1em; font-weight: 700; color: var(--text);
+  margin: 26px 0 12px; padding-bottom: 6px; border-bottom: 2px solid var(--border); }
+h4.subsection { font-size: 0.95em; font-weight: 700; color: var(--accent-dark); margin: 16px 0 8px; }
+
+/* ── CONCEPT CARD ── */
+.concept-card { background: var(--surface); border: 1px solid var(--border);
+  border-radius: 10px; padding: 16px 20px; margin: 10px 0; }
+.concept-card.highlight { border-left: 4px solid var(--accent); background: var(--accent-light); }
+.concept-card p { margin-bottom: 8px; }
+.concept-card p:last-child { margin-bottom: 0; }
+
+/* ── FORMULA BOX ── */
+.formula-box { background: #0f172a; color: #e2e8f0; border-radius: 10px;
+  padding: 16px 24px; margin: 12px 0; text-align: center; font-size: 1.15em; }
+.formula-box .katex { font-size: 1.2em; }
+.formula-box .label { display: block; font-size: 0.7em; text-transform: uppercase;
+  letter-spacing: 0.1em; color: #94a3b8; margin-top: 8px; }
+
+.var-key { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 4px 16px; margin: 6px 0 14px; padding: 10px 16px;
+  background: var(--surface-alt); border-radius: 8px; border: 1px solid var(--border);
+  font-size: 0.85em; }
+.var-key .v { display: flex; gap: 6px; align-items: baseline; }
+.var-key .v .sym { font-family: 'JetBrains Mono', monospace; font-weight: 600;
+  color: var(--accent-dark); min-width: 30px; }
+.var-key .v .def { color: var(--text-secondary); }
+
+/* ── DATA TABLES ── */
+table.data-table { width: 100%; border-collapse: collapse; margin: 12px 0;
+  font-size: 0.9em; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); }
+table.data-table thead th { background: #1e293b; color: white; padding: 10px 12px;
+  text-align: left; font-weight: 600; font-size: 0.85em; text-transform: uppercase;
+  letter-spacing: 0.04em; }
+table.data-table td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+table.data-table tr:nth-child(even) { background: var(--surface-alt); }
+table.data-table tr:hover { background: #eef2ff; }
+table.data-table .mono { font-family: 'JetBrains Mono', monospace; font-size: 0.9em; }
+
+/* ── Q&A ── */
+.qa-section { margin: 18px 0; }
+.qa-section h4 { font-size: 0.82em; text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--green); margin-bottom: 8px; display: flex; align-items: center; gap: 6px; }
+.qa { background: var(--surface); border: 1px solid var(--border);
+  border-radius: 8px; margin: 6px 0; overflow: hidden; }
+.qa-q { padding: 12px 16px; font-weight: 600; font-size: 0.92em; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center;
+  user-select: none; transition: background 0.15s; }
+.qa-q:hover { background: var(--surface-alt); }
+.qa-q::after { content: 'Show Answer'; font-size: 0.72em; font-weight: 600;
+  color: var(--accent); background: var(--accent-light); padding: 3px 10px;
+  border-radius: 12px; flex-shrink: 0; margin-left: 12px; white-space: nowrap; }
+.qa.open .qa-q::after { content: 'Hide'; background: var(--surface-alt); color: var(--text-secondary); }
+.qa-a { display: none; padding: 12px 16px; background: var(--green-light);
+  border-top: 1px solid #bbf7d0; font-size: 0.92em; color: #166534; }
+.qa.open .qa-a { display: block; }
+.qa-a strong { color: #14532d; }
+
+/* ── DIAGRAM BOX ── */
+.diagram-box { background: var(--surface); border: 1px solid var(--border);
+  border-radius: 10px; padding: 20px; margin: 14px 0; text-align: center; }
+.diagram-box .caption { font-size: 0.82em; color: var(--text-secondary);
+  margin-top: 10px; font-style: italic; }
+.diagram-box svg { max-width: 100%; height: auto; }
+
+/* ── KEY POINTS ── */
+.key-point { display: flex; gap: 10px; align-items: flex-start; padding: 10px 14px;
+  background: var(--surface); border-radius: 8px; margin: 6px 0;
+  border: 1px solid var(--border); font-size: 0.93em; }
+.key-point .dot { width: 8px; height: 8px; border-radius: 50%;
+  flex-shrink: 0; margin-top: 7px; }
+.key-point.blue .dot { background: var(--accent); }
+.key-point.green .dot { background: var(--green); }
+.key-point.orange .dot { background: var(--orange); }
+.key-point.purple .dot { background: var(--purple); }
+.key-point.red .dot { background: var(--red); }
+.key-point.teal .dot { background: var(--teal); }
+
+/* ── COMPARISON ── */
+.comparison { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 12px 0; }
+.comparison .side { background: var(--surface); border: 1px solid var(--border);
+  border-radius: 10px; padding: 16px; }
+.comparison .side h5 { font-size: 0.95em; margin-bottom: 8px; padding-bottom: 6px;
+  border-bottom: 2px solid var(--border); font-weight: 700; }
+.comparison .side.left h5 { color: var(--accent); border-color: var(--accent); }
+.comparison .side.right h5 { color: var(--orange); border-color: var(--orange); }
+.comparison .side ul { list-style: none; font-size: 0.9em; }
+.comparison .side li { padding: 4px 0; }
+.comparison .side li::before { content: '→ '; color: var(--text-secondary); }
+
+/* ── MEMORY AID ── */
+.memory-aid { background: linear-gradient(135deg, #fefce8, #fef9c3);
+  border: 1px solid #fde047; border-radius: 10px; padding: 14px 18px;
+  margin: 14px 0; font-size: 0.93em; }
+.memory-aid .tag { font-size: 0.72em; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.08em; color: #a16207; margin-bottom: 6px; }
+.memory-aid strong { color: #713f12; }
+
+/* ── REACTION BOX ── */
+.reaction-box { background: var(--surface); border: 2px solid var(--border);
+  border-radius: 10px; padding: 16px 20px; margin: 12px 0; text-align: center;
+  font-family: 'JetBrains Mono', monospace; font-size: 0.95em; }
+.reaction-box .label { font-family: 'DM Sans', sans-serif; font-size: 0.78em;
+  color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.08em;
+  margin-bottom: 8px; font-weight: 600; }
+
+/* ── STRUCTURAL FORMULA (monospace pre) ── */
+pre.struct { background: var(--surface-alt); border: 1px solid var(--border);
+  border-radius: 8px; padding: 12px 16px; margin: 10px 0; overflow-x: auto;
+  font-family: 'JetBrains Mono', monospace; font-size: 0.9em; line-height: 1.5; }
+
+/* ── FOOTER ── */
+footer { text-align: center; padding: 40px 24px; color: var(--text-secondary); font-size: 0.85em; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 640px) {
+  .hero h1 { font-size: 2em; }
+  .comparison { grid-template-columns: 1fr; }
+  .toc-grid { grid-template-columns: 1fr; }
+}
+@media print {
+  .hero { padding: 30px 20px; }
+  .qa-a { display: block !important; }
+  .qa-q::after { display: none; }
+  body { font-size: 12px; }
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>Organic Chemistry</h1>
+  <div class="subtitle">Regents Chemistry · Unit 14 Study Guide</div>
+  <div class="badge">Hydrocarbons · Functional Groups · Reactions · Practice Q's</div>
+</div>
+
+<div class="container">
+
+<div class="toc">
+  <h3>Quick Navigation</h3>
+  <div class="toc-grid">
+    <a href="#u1"><span class="num">01</span> Intro to Organic Chem</a>
+    <a href="#u2"><span class="num">02</span> Hydrocarbons</a>
+    <a href="#u3"><span class="num">03</span> IUPAC Naming</a>
+    <a href="#u4"><span class="num">04</span> Branched Hydrocarbons</a>
+    <a href="#u5"><span class="num">05</span> Isomers</a>
+    <a href="#u6"><span class="num">06</span> Distillation &amp; Cracking</a>
+    <a href="#u7"><span class="num">07</span> Functional Groups</a>
+    <a href="#u8"><span class="num">08</span> Alcohol Classification</a>
+    <a href="#u9"><span class="num">09</span> Organic Reactions</a>
+    <a href="#u10"><span class="num">10</span> Reference Tables</a>
+  </div>
+</div>
+
+<!-- ════════════════════════════════ UNIT 1 ════════════════════════════════ -->
+<div class="unit" id="u1">
+<div class="unit-header u-blue"><span class="icon">⚗️</span> Unit 1: Introduction to Organic Chemistry</div>
+
+<h3 class="section-title">What is Organic Chemistry?</h3>
+
+<div class="concept-card highlight">
+<p><strong>Organic Chemistry</strong> is the study of <strong>carbon and carbon-containing compounds</strong>. Organic compounds are covalently bonded compounds containing carbon.</p>
+<p><strong>Exceptions (NOT organic):</strong> carbonates (CO<sub>3</sub><sup>2-</sup>), carbon dioxide (CO<sub>2</sub>), and carbon monoxide (CO) are inorganic.</p>
+</div>
+
+<div class="key-point blue"><div class="dot"></div><div>The most common elements bonded to carbon in organic compounds are <strong>hydrogen, oxygen, nitrogen, phosphorus, and the halogens</strong>.</div></div>
+
+<h3 class="section-title">Why Carbon is Special</h3>
+
+<div class="key-point green"><div class="dot"></div><div>Carbon forms <strong>strong, stable bonds</strong> with other carbon atoms.</div></div>
+<div class="key-point green"><div class="dot"></div><div>Carbon chains can <strong>"close in"</strong> on themselves to form <strong>rings</strong> (5, 6, and 7 membered rings are most common).</div></div>
+<div class="key-point green"><div class="dot"></div><div>Carbon has a valency of <strong>4</strong>: it forms 4 covalent bonds to achieve a stable octet.</div></div>
+<div class="key-point green"><div class="dot"></div><div>Carbon's small size lets it form <strong>strong multiple bonds</strong> (double and triple bonds).</div></div>
+
+<h3 class="section-title">The HONC-1234 Rule</h3>
+
+<div class="memory-aid">
+<div class="tag">🧠 Memory Aid: HONC-1234</div>
+This tells you how many bonds each common atom forms in organic compounds:
+<table class="data-table" style="margin-top:10px">
+<thead><tr><th>Atom</th><th>Bonds</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td><strong>H</strong>ydrogen</td><td>1</td><td>1 valence electron</td></tr>
+<tr><td><strong>O</strong>xygen</td><td>2</td><td>6 valence, needs 2 more</td></tr>
+<tr><td><strong>N</strong>itrogen</td><td>3</td><td>5 valence, needs 3 more</td></tr>
+<tr><td><strong>C</strong>arbon</td><td>4</td><td>4 valence, needs 4 more</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 class="section-title">Properties of Organic Compounds</h3>
+
+<table class="data-table">
+<thead><tr><th>Property</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td><strong>Mostly nonpolar</strong> or weakly polar</td><td>C and H have similar electronegativities</td></tr>
+<tr><td><strong>Weak IMF</strong> (London Dispersion only)</td><td>Nonpolar molecules have weak intermolecular forces</td></tr>
+<tr><td><strong>Low</strong> melting and boiling points</td><td>Weak IMF means less energy to separate molecules</td></tr>
+<tr><td><strong>High vapor pressure</strong></td><td>Weak IMF lets molecules escape easily</td></tr>
+<tr><td><strong>Insoluble in water</strong></td><td>Nonpolar; "like dissolves like"</td></tr>
+<tr><td>Soluble in <strong>nonpolar solvents</strong></td><td>e.g., carbon tetrachloride, benzene</td></tr>
+<tr><td><strong>Nonelectrolytes</strong></td><td>Exception: organic acids in aqueous state</td></tr>
+<tr><td><strong>Slow reactions</strong></td><td>Covalent bonds need lots of energy to break (high activation energy)</td></tr>
+<tr><td><strong>Extremely diverse</strong></td><td>Carbon bonds covalently with itself in chains, rings, networks</td></tr>
+</tbody>
+</table>
+
+<div class="memory-aid">
+<div class="tag">💡 Why are organic compounds insoluble in water?</div>
+<strong>Like dissolves like.</strong> Water is polar, but most organic compounds (like methane) are nonpolar. Polar and nonpolar substances do not mix.
+</div>
+
+<div class="qa-section">
+<h4>✅ Practice Questions</h4>
+
+<div class="qa">
+<div class="qa-q">Organic compounds differ from inorganic compounds in that organic compounds generally have...</div>
+<div class="qa-a">
+<strong>Low melting points and are nonelectrolytes.</strong><br>
+Organic compounds have weak London dispersion forces (low MP/BP) and don't dissociate into ions in water (nonelectrolytes). The exception is organic acids, which can ionize in aqueous solution.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">Which element is composed of atoms that can form more than one covalent bond with each other?</div>
+<div class="qa-a">
+<strong>Carbon.</strong> Carbon can form single, double, AND triple covalent bonds with other carbons. This is why carbon forms such diverse molecules including chains, rings, and networks.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">Is water an appropriate solvent for methane? Why or why not?</div>
+<div class="qa-a">
+<strong>No.</strong> Water is polar, but methane (CH<sub>4</sub>) is nonpolar. <strong>Like dissolves like</strong>, so methane will not dissolve in water.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">Hydrocarbons are compounds that contain...</div>
+<div class="qa-a">
+<strong>Carbon and hydrogen, only.</strong> If oxygen, nitrogen, or other atoms are present, it's no longer a hydrocarbon (it would be a different functional group like an alcohol or amine).
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">In general, which property do organic compounds share?</div>
+<div class="qa-a">
+<strong>Slow reaction rate.</strong> Organic reactions are complex and require breaking strong covalent bonds, which means high activation energies and slower reactions compared to ionic reactions.
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ════════════════════════════════ UNIT 2 ════════════════════════════════ -->
+<div class="unit" id="u2">
+<div class="unit-header u-green"><span class="icon">🔗</span> Unit 2: Hydrocarbons &amp; Homologous Series</div>
+
+<h3 class="section-title">What is a Hydrocarbon?</h3>
+
+<div class="concept-card highlight">
+A <strong>hydrocarbon</strong> is a molecule that contains <strong>only carbon and hydrogen</strong>. Hydrocarbons are organized into families called <strong>homologous series</strong>.
+</div>
+
+<h3 class="section-title">Aliphatic vs. Aromatic Hydrocarbons</h3>
+
+<div class="comparison">
+  <div class="side left">
+    <h5>Aliphatic Hydrocarbons</h5>
+    <ul>
+      <li>Open-chain or straight-chain shaped</li>
+      <li>Includes <strong>alkanes, alkenes, alkynes</strong></li>
+      <li>Can also be <strong>cyclic</strong> (cycloalkanes)</li>
+      <li>Example: butane, propene</li>
+    </ul>
+  </div>
+  <div class="side right">
+    <h5>Aromatic Hydrocarbons</h5>
+    <ul>
+      <li><strong>Ring-shaped</strong> with alternating double bonds</li>
+      <li>Based on a <strong>benzene ring</strong></li>
+      <li>Example: benzene (C<sub>6</sub>H<sub>6</sub>), toluene (C<sub>7</sub>H<sub>8</sub>)</li>
+      <li>Drawn as a hexagon with a circle inside</li>
+    </ul>
+  </div>
+</div>
+
+<h3 class="section-title">Homologous Series Definition</h3>
+
+<div class="concept-card">
+A <strong>homologous series</strong> is a family of hydrocarbons with:
+<ul style="margin: 8px 0 0 20px;">
+<li>Similar chemical properties</li>
+<li>The same general formula</li>
+<li>Members that differ from one another by <strong>CH<sub>2</sub></strong></li>
+</ul>
+<p style="margin-top:8px"><strong>📋 See Reference Table Q</strong> for the homologous series of hydrocarbons.</p>
+</div>
+
+<h3 class="section-title">The Three Major Homologous Series (Table Q)</h3>
+
+<table class="data-table">
+<thead><tr><th>Name</th><th>General Formula</th><th>Bonds</th><th>Saturated?</th><th>First Member</th></tr></thead>
+<tbody>
+<tr><td><strong>Alkanes</strong></td><td class="mono">C<sub>n</sub>H<sub>2n+2</sub></td><td>Single only</td><td>✅ Saturated</td><td>methane (CH<sub>4</sub>)</td></tr>
+<tr><td><strong>Alkenes</strong></td><td class="mono">C<sub>n</sub>H<sub>2n</sub></td><td>At least 1 double</td><td>❌ Unsaturated</td><td>ethene (C<sub>2</sub>H<sub>4</sub>)</td></tr>
+<tr><td><strong>Alkynes</strong></td><td class="mono">C<sub>n</sub>H<sub>2n−2</sub></td><td>At least 1 triple</td><td>❌ Unsaturated</td><td>ethyne (C<sub>2</sub>H<sub>2</sub>)</td></tr>
+</tbody>
+</table>
+
+<div class="formula-box">
+$$\text{Alkane: } C_nH_{2n+2}, \quad \text{Alkene: } C_nH_{2n}, \quad \text{Alkyne: } C_nH_{2n-2}$$
+<span class="label">General Formulas (Reference Table Q)</span>
+</div>
+<div class="var-key">
+<div class="v"><span class="sym">n</span><span class="def">= number of carbon atoms</span></div>
+<div class="v"><span class="sym">2n</span><span class="def">= number of hydrogens</span></div>
+</div>
+
+<h3 class="section-title">Saturated vs. Unsaturated</h3>
+
+<div class="comparison">
+  <div class="side left">
+    <h5>Saturated Hydrocarbon</h5>
+    <ul>
+      <li>Contains <strong>ONLY single covalent bonds</strong> between carbon atoms</li>
+      <li>"Saturated" with hydrogen (max possible)</li>
+      <li>Only <strong>alkanes</strong> are saturated</li>
+    </ul>
+  </div>
+  <div class="side right">
+    <h5>Unsaturated Hydrocarbon</h5>
+    <ul>
+      <li>Contains <strong>one or more double or triple</strong> covalent bonds</li>
+      <li>Less than max amount of hydrogen</li>
+      <li><strong>Alkenes and alkynes</strong> are unsaturated</li>
+    </ul>
+  </div>
+</div>
+
+<div class="memory-aid">
+<div class="tag">🧠 Why are double/triple bonds "unsaturated"?</div>
+A double or triple bond uses up bonding sites between two carbons that could have held hydrogens. So the molecule isn't "filled up" (saturated) with the maximum amount of hydrogen possible.
+</div>
+
+<h3 class="section-title">Diagram: Hydrocarbon Classification</h3>
+
+<div class="diagram-box">
+<svg viewBox="0 0 700 380" style="max-width:680px">
+  <!-- Main box -->
+  <rect x="270" y="10" width="160" height="48" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="350" y="40" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="15" font-weight="700" fill="#1e40af">HYDROCARBONS</text>
+  
+  <!-- Lines down -->
+  <line x1="350" y1="58" x2="180" y2="90" stroke="#5a584f" stroke-width="2"/>
+  <line x1="350" y1="58" x2="520" y2="90" stroke="#5a584f" stroke-width="2"/>
+  
+  <!-- Aliphatic / Aromatic -->
+  <rect x="100" y="90" width="160" height="42" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="180" y="116" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="13" font-weight="700" fill="#166534">ALIPHATIC (chains)</text>
+  
+  <rect x="440" y="90" width="160" height="42" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="520" y="116" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="13" font-weight="700" fill="#991b1b">AROMATIC (rings)</text>
+  
+  <!-- Lines from aliphatic -->
+  <line x1="180" y1="132" x2="60" y2="180" stroke="#5a584f" stroke-width="1.5"/>
+  <line x1="180" y1="132" x2="180" y2="180" stroke="#5a584f" stroke-width="1.5"/>
+  <line x1="180" y1="132" x2="300" y2="180" stroke="#5a584f" stroke-width="1.5"/>
+  
+  <!-- Three categories -->
+  <rect x="10" y="180" width="120" height="60" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="70" y="205" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="13" font-weight="700" fill="#9a3412">ALKANES</text>
+  <text x="70" y="223" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#9a3412">CₙH₂ₙ₊₂</text>
+  
+  <rect x="120" y="180" width="120" height="60" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="180" y="205" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="13" font-weight="700" fill="#5b21b6">ALKENES</text>
+  <text x="180" y="223" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#5b21b6">CₙH₂ₙ</text>
+  
+  <rect x="240" y="180" width="120" height="60" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+  <text x="300" y="205" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="13" font-weight="700" fill="#115e59">ALKYNES</text>
+  <text x="300" y="223" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#115e59">CₙH₂ₙ₋₂</text>
+  
+  <!-- Bond labels -->
+  <text x="70" y="265" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#5a584f">single bonds</text>
+  <text x="70" y="282" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#5a584f">SATURATED</text>
+  
+  <text x="180" y="265" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#5a584f">≥1 double bond</text>
+  <text x="180" y="282" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#5a584f">unsaturated</text>
+  
+  <text x="300" y="265" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#5a584f">≥1 triple bond</text>
+  <text x="300" y="282" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#5a584f">unsaturated</text>
+  
+  <!-- Aromatic example -->
+  <text x="520" y="180" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="12" fill="#991b1b">Example: Benzene</text>
+  <polygon points="490,205 530,205 550,235 530,265 490,265 470,235" fill="none" stroke="#991b1b" stroke-width="2"/>
+  <circle cx="510" cy="235" r="14" fill="none" stroke="#991b1b" stroke-width="1.5"/>
+  <text x="510" y="295" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#991b1b">C₆H₆</text>
+  
+  <!-- Suffixes -->
+  <rect x="10" y="320" width="680" height="50" rx="8" fill="#fefce8" stroke="#fde047" stroke-width="1.5"/>
+  <text x="350" y="340" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="13" font-weight="700" fill="#a16207">SUFFIX RULES</text>
+  <text x="350" y="358" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="12" fill="#713f12">-ane = single bond  ·  -ene = double bond  ·  -yne = triple bond</text>
+</svg>
+<div class="caption">Classification of hydrocarbons with general formulas and key features</div>
+</div>
+
+<h3 class="section-title">Counting Hydrogens: Plug into Formulas</h3>
+
+<div class="memory-aid">
+<div class="tag">⚡ Quick Practice</div>
+For <strong>hexane</strong> (alkane, n=6): 2(6)+2 = <strong>14 H</strong> → C<sub>6</sub>H<sub>14</sub><br>
+For <strong>hexene</strong> (alkene, n=6): 2(6) = <strong>12 H</strong> → C<sub>6</sub>H<sub>12</sub><br>
+For <strong>hexyne</strong> (alkyne, n=6): 2(6)−2 = <strong>10 H</strong> → C<sub>6</sub>H<sub>10</sub><br>
+<em>Notice: each unsaturation reduces H count by 2.</em>
+</div>
+
+<div class="qa-section">
+<h4>✅ Practice Questions</h4>
+
+<div class="qa">
+<div class="qa-q">How many hydrogen atoms are in hexane? In heptyne?</div>
+<div class="qa-a">
+<strong>Hexane:</strong> alkane formula C<sub>n</sub>H<sub>2n+2</sub>, n=6. So 2(6)+2 = <strong>14 hydrogens</strong>. Formula: C<sub>6</sub>H<sub>14</sub>.<br>
+<strong>Heptyne:</strong> alkyne formula C<sub>n</sub>H<sub>2n−2</sub>, n=7. So 2(7)−2 = <strong>12 hydrogens</strong>. Formula: C<sub>7</sub>H<sub>12</sub>.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">Which structural formula correctly represents a hydrocarbon? (a) C with single bond to C, missing H's (b) C=C with H's (c) C–C with =O (d) C≡C without all H's</div>
+<div class="qa-a">
+<strong>(b)</strong> The structure with C=C and the correct number of hydrogens. Hydrocarbons contain ONLY C and H, so any structure with O, N, or missing bonds is wrong.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">Which atoms can bond with each other to form chains, rings, or networks?</div>
+<div class="qa-a">
+<strong>Carbon.</strong> This is one of carbon's most unique properties. Hydrogen, oxygen, and nitrogen don't form long chains with themselves the way carbon does.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">When 2 carbon atoms form a double bond, how many pairs of electrons are shared between them?</div>
+<div class="qa-a">
+<strong>2 pairs</strong> (4 electrons total). Single = 1 pair, double = 2 pairs, triple = 3 pairs.
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ════════════════════════════════ UNIT 3 ════════════════════════════════ -->
+<div class="unit" id="u3">
+<div class="unit-header u-purple"><span class="icon">🏷️</span> Unit 3: IUPAC Naming Basics</div>
+
+<h3 class="section-title">Reference Table P: Organic Prefixes</h3>
+
+<div class="concept-card highlight">
+The <strong>prefix</strong> of an organic compound's name tells you the <strong>number of carbons</strong> in the parent chain.
+</div>
+
+<table class="data-table">
+<thead><tr><th>Prefix</th><th># of Carbons</th><th>Prefix</th><th># of Carbons</th></tr></thead>
+<tbody>
+<tr><td><strong>meth-</strong></td><td>1</td><td><strong>hex-</strong></td><td>6</td></tr>
+<tr><td><strong>eth-</strong></td><td>2</td><td><strong>hept-</strong></td><td>7</td></tr>
+<tr><td><strong>prop-</strong></td><td>3</td><td><strong>oct-</strong></td><td>8</td></tr>
+<tr><td><strong>but-</strong></td><td>4</td><td><strong>non-</strong></td><td>9</td></tr>
+<tr><td><strong>pent-</strong></td><td>5</td><td><strong>dec-</strong></td><td>10</td></tr>
+</tbody>
+</table>
+
+<div class="memory-aid">
+<div class="tag">🧠 Memorize Prefixes 1-10</div>
+<strong>"Mary Ethel Pretty Buttercup Pansies, Honestly Hopes Octopuses Never Die"</strong><br>
+(meth, eth, prop, but, pent, hex, hept, oct, non, dec). Make up your own mnemonic if it helps!
+</div>
+
+<h3 class="section-title">Anatomy of a Name: "3-heptene"</h3>
+
+<div class="diagram-box">
+<svg viewBox="0 0 600 180" style="max-width:580px">
+  <!-- Boxes -->
+  <rect x="20" y="40" width="80" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="60" y="78" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="22" font-weight="700" fill="#1e40af">3-</text>
+  
+  <rect x="120" y="40" width="120" height="60" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="180" y="78" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="22" font-weight="700" fill="#166534">hept</text>
+  
+  <rect x="260" y="40" width="100" height="60" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="310" y="78" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="22" font-weight="700" fill="#5b21b6">ene</text>
+
+  <!-- Arrows -->
+  <line x1="60" y1="100" x2="60" y2="125" stroke="#5a584f" stroke-width="1.5"/>
+  <line x1="180" y1="100" x2="180" y2="125" stroke="#5a584f" stroke-width="1.5"/>
+  <line x1="310" y1="100" x2="310" y2="125" stroke="#5a584f" stroke-width="1.5"/>
+  
+  <!-- Labels -->
+  <text x="60" y="140" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#1e40af" font-weight="600">Position #</text>
+  <text x="60" y="155" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="#5a584f">where double</text>
+  <text x="60" y="167" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="#5a584f">bond starts</text>
+  
+  <text x="180" y="140" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#166534" font-weight="600">Prefix</text>
+  <text x="180" y="155" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="#5a584f">7 carbons</text>
+  <text x="180" y="167" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="#5a584f">in parent chain</text>
+  
+  <text x="310" y="140" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#5b21b6" font-weight="600">Suffix</text>
+  <text x="310" y="155" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="#5a584f">one double bond</text>
+  <text x="310" y="167" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="#5a584f">(alkene)</text>
+  
+  <!-- Equals -->
+  <text x="450" y="60" font-family="Instrument Serif,serif" font-size="22" fill="#1a1a18">=</text>
+  <text x="490" y="60" font-family="DM Sans,sans-serif" font-size="14" font-weight="700" fill="#1a1a18">A 7-carbon</text>
+  <text x="490" y="80" font-family="DM Sans,sans-serif" font-size="14" font-weight="700" fill="#1a1a18">alkene with a</text>
+  <text x="490" y="100" font-family="DM Sans,sans-serif" font-size="14" font-weight="700" fill="#1a1a18">double bond at</text>
+  <text x="490" y="120" font-family="DM Sans,sans-serif" font-size="14" font-weight="700" fill="#1a1a18">carbon 3.</text>
+</svg>
+<div class="caption">Breaking down "3-heptene" into its three parts</div>
+</div>
+
+<h3 class="section-title">Suffix Rules</h3>
+
+<div class="comparison">
+  <div class="side left">
+    <h5>Suffix tells you Bond Type</h5>
+    <ul>
+      <li><strong>-ane</strong> = all single bonds (alkane)</li>
+      <li><strong>-ene</strong> = at least one double bond (alkene)</li>
+      <li><strong>-yne</strong> = at least one triple bond (alkyne)</li>
+    </ul>
+  </div>
+  <div class="side right">
+    <h5>Number tells you Position</h5>
+    <ul>
+      <li>The number indicates which carbon the multiple bond starts on</li>
+      <li>Always pick the <strong>lowest possible number</strong></li>
+      <li>"1-pentene" means the double bond starts at carbon 1</li>
+    </ul>
+  </div>
+</div>
+
+<h3 class="section-title">Why "1-Heptene" doesn't need a number, but "3-Heptene" does</h3>
+
+<div class="memory-aid">
+<div class="tag">📝 Naming Rule</div>
+You need a number when there's <strong>more than one possible position</strong> for the double/triple bond. <strong>Methene doesn't exist</strong> because one carbon can't double bond with itself, you need 2 carbons minimum. Also "1-heptene" is just called heptene if context allows, but "3-heptene" requires the number because the bond could be at 1, 2, or 3.
+</div>
+
+<h3 class="section-title">Naming Halocarbons (Halides)</h3>
+
+<div class="concept-card">
+A <strong>halocarbon</strong> contains a halogen (F, Cl, Br, I). To name:
+<ol style="margin: 8px 0 0 22px;">
+<li>Identify the parent alkane chain</li>
+<li>Use the halogen prefix: <strong>fluoro-, chloro-, bromo-, iodo-</strong></li>
+<li>Use a number to indicate which carbon the halogen is on</li>
+<li>Use Greek prefixes (di-, tri-, tetra-) if there are multiple of the same halogen</li>
+</ol>
+</div>
+
+<table class="data-table">
+<thead><tr><th>Compound</th><th>Structure</th></tr></thead>
+<tbody>
+<tr><td><strong>1-chloropropane</strong></td><td>Cl is on carbon 1 of a 3-carbon alkane</td></tr>
+<tr><td><strong>1,1-difluoroethane</strong></td><td>Two F's both on carbon 1 of a 2-carbon alkane</td></tr>
+<tr><td><strong>1,2-difluoroethane</strong></td><td>One F on carbon 1, one F on carbon 2 (an isomer of above)</td></tr>
+<tr><td><strong>1,4-dichloropentane</strong></td><td>Cl's on carbons 1 and 4 of a 5-carbon alkane</td></tr>
+</tbody>
+</table>
+
+<div class="qa-section">
+<h4>✅ Practice Questions</h4>
+
+<div class="qa">
+<div class="qa-q">What is the correct IUPAC name for: H–CCl(H)–CH<sub>2</sub>–CCl(H)–CH<sub>3</sub>?</div>
+<div class="qa-a">
+<strong>1,3-dichlorobutane.</strong> Count carbons (4 = butane), find Cl positions (carbons 1 and 3, numbering from the end that gives lower numbers), use "di" prefix for two Cl's.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">How many carbons are in propyne?</div>
+<div class="qa-a">
+<strong>3 carbons.</strong> "prop-" = 3, and "-yne" tells us it's an alkyne.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">What part of the name "3-heptene" represents the double bond, and which part represents the carbon count?</div>
+<div class="qa-a">
+The <strong>"3-"</strong> tells you where the double bond starts (carbon 3). The <strong>"hept"</strong> means 7 carbons in the parent chain. The <strong>"-ene"</strong> tells you it's an alkene (one double bond).
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ════════════════════════════════ UNIT 4 ════════════════════════════════ -->
+<div class="unit" id="u4">
+<div class="unit-header u-orange"><span class="icon">🌿</span> Unit 4: Branched Hydrocarbons</div>
+
+<h3 class="section-title">What is an Alkyl Group?</h3>
+
+<div class="concept-card highlight">
+An <strong>alkyl group</strong> is an alkane molecule fragment that branches off the main hydrocarbon chain. To name them, take the alkane prefix and replace <strong>"-ane"</strong> with <strong>"-yl"</strong>.
+</div>
+
+<table class="data-table">
+<thead><tr><th>Alkyl Group</th><th>Structure</th><th>Source Alkane</th></tr></thead>
+<tbody>
+<tr><td><strong>methyl</strong></td><td>−CH<sub>3</sub></td><td>methane</td></tr>
+<tr><td><strong>ethyl</strong></td><td>−CH<sub>2</sub>CH<sub>3</sub></td><td>ethane</td></tr>
+<tr><td><strong>propyl</strong></td><td>−CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub></td><td>propane</td></tr>
+<tr><td><strong>butyl</strong></td><td>−CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub></td><td>butane</td></tr>
+</tbody>
+</table>
+
+<h3 class="section-title">The 6 Rules for Naming Branched Hydrocarbons</h3>
+
+<div class="key-point blue"><div class="dot"></div><div><strong>Rule 1.</strong> Find the <strong>longest continuous unbroken chain</strong> of carbons. This is the <strong>parent chain</strong>. Use Table P to get the prefix.</div></div>
+
+<div class="key-point blue"><div class="dot"></div><div><strong>Rule 2.</strong> Identify the <strong>alkyl groups</strong> (branches). Replace "-ane" with "-yl" to name them.</div></div>
+
+<div class="key-point blue"><div class="dot"></div><div><strong>Rule 3.</strong> Number the carbons so that the alkyl group gets the <strong>LOWEST possible number</strong> ("shortest address"). Use that number to specify which carbon the branch is on.</div></div>
+
+<div class="key-point blue"><div class="dot"></div><div><strong>Rule 4.</strong> If there are <strong>multiple of the same alkyl group</strong>, use Greek prefixes: <strong>di- (2), tri- (3), tetra- (4)</strong>, and list the position number for each.</div></div>
+
+<div class="key-point blue"><div class="dot"></div><div><strong>Rule 5.</strong> When <strong>different alkyl groups</strong> are present, list them in <strong>alphabetical order</strong> (ignore the di-, tri- prefixes when alphabetizing).</div></div>
+
+<div class="key-point blue"><div class="dot"></div><div><strong>Rule 6.</strong> In <strong>unsaturated compounds</strong>, the double/triple bond <strong>MUST be in the main chain</strong>, and it gets the <strong>lowest possible number</strong>, even before the alkyl groups. Alkyl groups are named first, double/triple bonds named after.</div></div>
+
+<div class="memory-aid">
+<div class="tag">🧠 Use ONE Numbering System</div>
+Don't number from one end for the alkyl group and the other end for the double bond. Pick whichever direction gives the <strong>lowest set of numbers overall</strong>, with the multiple bond taking priority.
+</div>
+
+<h3 class="section-title">Worked Examples</h3>
+
+<div class="concept-card">
+<h4 class="subsection">Example 1: Multiple of Same Alkyl Group</h4>
+<pre class="struct">CH₃ − CH − CH₂ − CH − CH − CH₃    ← parent: hexane (6 C's)
+       |              |     |
+      CH₃            CH₃   CH₃     ← three methyl groups</pre>
+<p><strong>Name:</strong> 2,3,5-trimethylhexane (numbered to give lowest set: 2+3+5 = 10, vs. 2+4+5 = 11 from the other end).</p>
+</div>
+
+<div class="concept-card">
+<h4 class="subsection">Example 2: Different Alkyl Groups (Alphabetical)</h4>
+<pre class="struct">CH₃ − CH₂ − CH − CH − CH₂ − CH₃    ← parent: hexane
+              |    |
+             CH₂  CH₃
+              |
+             CH₃</pre>
+<p><strong>Name:</strong> 3-ethyl-4-methylhexane. <em>Ethyl comes before methyl alphabetically.</em></p>
+</div>
+
+<div class="concept-card">
+<h4 class="subsection">Example 3: With a Double Bond</h4>
+<pre class="struct">H₂C = CH − CH − CH − CH₃    ← parent: pentene
+            |    |
+           CH₃  H</pre>
+<p><strong>Name:</strong> 3-methyl-1-pentene. The double bond gets position 1 (lowest), then methyl is on carbon 3.</p>
+</div>
+
+<div class="qa-section">
+<h4>✅ Practice Questions</h4>
+
+<div class="qa">
+<div class="qa-q">What is the IUPAC name of CH₃−CH(CH₃)−CH₂−CH₃?</div>
+<div class="qa-a">
+<strong>methylbutane</strong> (sometimes written 2-methylbutane). Parent chain has 4 carbons (butane), with a methyl branch on carbon 2.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">Name CH₃−CH(CH₃)−CH(CH₃)−CH₃.</div>
+<div class="qa-a">
+<strong>2,3-dimethylbutane.</strong> 4-carbon parent (butane) with two methyl groups on carbons 2 and 3.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">Name a compound with 5 C parent chain, 2 methyls on C-3, with the structure CH₃−CH₂−C(CH₃)₂−CH₃ wait recalculate: CH₃ side group on C3 and another CH₂CH₃ on C3, with parent being 5 carbons.</div>
+<div class="qa-a">
+<strong>3,3-dimethylpentane.</strong> Always look for the LONGEST possible chain. Sometimes the parent chain isn't the most obvious horizontal line. Pick the chain that gives the most carbons.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">Why is the alkyl group given the lowest possible number?</div>
+<div class="qa-a">
+This is the IUPAC <strong>"lowest locant"</strong> rule, sometimes called "shortest address." It ensures that everyone names the same molecule the same way, regardless of which end of the chain they start counting from.
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ════════════════════════════════ UNIT 5 ════════════════════════════════ -->
+<div class="unit" id="u5">
+<div class="unit-header u-teal"><span class="icon">🪞</span> Unit 5: Isomers</div>
+
+<h3 class="section-title">What is an Isomer?</h3>
+
+<div class="concept-card highlight">
+<strong>Isomers</strong> are compounds that have the <strong>same molecular formula</strong> but <strong>different structural formulas</strong>, and therefore different physical and chemical properties.
+</div>
+
+<div class="comparison">
+  <div class="side left">
+    <h5>Same About Isomers</h5>
+    <ul>
+      <li>Same molecular formula</li>
+      <li>Same number of each atom</li>
+      <li>Same molecular mass</li>
+    </ul>
+  </div>
+  <div class="side right">
+    <h5>Different About Isomers</h5>
+    <ul>
+      <li>Different structural formulas</li>
+      <li>Different physical properties (BP, MP, density)</li>
+      <li>Different chemical properties</li>
+    </ul>
+  </div>
+</div>
+
+<h3 class="section-title">Isomers of Butane (C<sub>4</sub>H<sub>10</sub>)</h3>
+
+<div class="concept-card">
+<h4 class="subsection">1. Butane (straight chain)</h4>
+<pre class="struct">H − C − C − C − C − H        all 4 carbons in a row</pre>
+
+<h4 class="subsection">2. Methylpropane (branched)</h4>
+<pre class="struct">     CH₃
+      |
+H − C − C − C − H            3-carbon parent + methyl branch</pre>
+<p style="font-size:0.9em; color: var(--text-secondary);"><em>Both have molecular formula C<sub>4</sub>H<sub>10</sub>, but different shapes!</em></p>
+</div>
+
+<h3 class="section-title">All 3 Isomers of Pentane (C<sub>5</sub>H<sub>12</sub>)</h3>
+
+<table class="data-table">
+<thead><tr><th>Isomer</th><th>Structure</th><th>Formula</th></tr></thead>
+<tbody>
+<tr><td><strong>Pentane</strong></td><td>5-carbon straight chain</td><td>C<sub>5</sub>H<sub>12</sub></td></tr>
+<tr><td><strong>Methylbutane</strong></td><td>4-carbon chain with methyl on C2</td><td>C<sub>5</sub>H<sub>12</sub></td></tr>
+<tr><td><strong>Dimethylpropane</strong></td><td>3-carbon chain with 2 methyls on C2</td><td>C<sub>5</sub>H<sub>12</sub></td></tr>
+</tbody>
+</table>
+
+<h3 class="section-title">All 5 Isomers of Hexane (C<sub>6</sub>H<sub>14</sub>)</h3>
+
+<table class="data-table">
+<thead><tr><th>#</th><th>Isomer Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><strong>Hexane</strong></td><td>6-carbon straight chain</td></tr>
+<tr><td>2</td><td><strong>2-methylpentane</strong></td><td>5-carbon chain, methyl on C2</td></tr>
+<tr><td>3</td><td><strong>3-methylpentane</strong></td><td>5-carbon chain, methyl on C3</td></tr>
+<tr><td>4</td><td><strong>2,2-dimethylbutane</strong></td><td>4-carbon chain, two methyls on C2</td></tr>
+<tr><td>5</td><td><strong>2,3-dimethylbutane</strong></td><td>4-carbon chain, methyls on C2 and C3</td></tr>
+</tbody>
+</table>
+
+<div class="memory-aid">
+<div class="tag">🧠 Strategy: Drawing All Isomers</div>
+<strong>Step 1:</strong> Start with the straight chain.<br>
+<strong>Step 2:</strong> Shorten by 1 carbon, add as a methyl branch (try all positions).<br>
+<strong>Step 3:</strong> Shorten by 2 carbons, add as ethyl OR two methyls (try all positions).<br>
+<strong>Step 4:</strong> Continue until no new structures are possible.<br>
+<em>Skip duplicates: 2-methylpentane = 4-methylpentane (same molecule, just renumbered).</em>
+</div>
+
+<div class="qa-section">
+<h4>✅ Practice Questions</h4>
+
+<div class="qa">
+<div class="qa-q">What is the same about two isomers? What is different?</div>
+<div class="qa-a">
+<strong>Same:</strong> molecular formula. <strong>Different:</strong> structural formula, and therefore physical/chemical properties.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">Is propanol an isomer of methyl ethyl ether?</div>
+<div class="qa-a">
+<strong>Yes!</strong> Both have the molecular formula C<sub>3</sub>H<sub>8</sub>O but different structures. Propanol is a 3-carbon alcohol; methyl ethyl ether has an oxygen bridge between methyl and ethyl groups. Different functional groups can still be isomers.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">Draw all 3 isomers of pentane.</div>
+<div class="qa-a">
+<strong>Pentane</strong> (straight 5-carbon chain), <strong>methylbutane</strong> (4-carbon chain with methyl on C2), and <strong>dimethylpropane</strong> (3-carbon chain with two methyls both on C2).
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ════════════════════════════════ UNIT 6 ════════════════════════════════ -->
+<div class="unit" id="u6">
+<div class="unit-header u-red"><span class="icon">🛢️</span> Unit 6: Fractional Distillation &amp; Cracking</div>
+
+<h3 class="section-title">What is Crude Oil?</h3>
+
+<div class="concept-card highlight">
+<strong>Crude oil</strong> is a mixture of <strong>hydrocarbons with different chain lengths</strong> that remains liquid at atmospheric pressures. It's harvested from beneath land or under the sea, and provides us with many useful hydrocarbons.
+</div>
+
+<h3 class="section-title">IMF and Chain Length</h3>
+
+<div class="key-point teal"><div class="dot"></div><div>As <strong>hydrocarbon chain length increases</strong>, intermolecular forces (London dispersion) <strong>increase</strong>.</div></div>
+<div class="key-point teal"><div class="dot"></div><div>Stronger IMF means it takes <strong>more energy to separate molecules</strong> → <strong>higher boiling point</strong>.</div></div>
+<div class="key-point teal"><div class="dot"></div><div>So: <strong>longer chains = higher BP</strong>; <strong>shorter chains = lower BP</strong>.</div></div>
+
+<h3 class="section-title">Fractional Distillation</h3>
+
+<div class="concept-card">
+<strong>Process:</strong> Crude oil is heated outside the column. The vapor is pumped into the column, which gets cooler as you go up. As vapors rise, the longer-chain molecules (higher BP) condense back to liquid first at the bottom; shorter chains keep rising and condense higher up.
+</div>
+
+<div class="memory-aid">
+<div class="tag">📝 Key Term: "Fraction"</div>
+A <strong>fraction</strong> is a mixture of hydrocarbons with similar boiling points that get collected together at the same level in the distillation column.
+</div>
+
+<h3 class="section-title">Distillation Column Diagram</h3>
+
+<div class="diagram-box">
+<svg viewBox="0 0 600 400" style="max-width:580px">
+  <!-- Column body -->
+  <rect x="180" y="30" width="240" height="320" fill="#f3f1ee" stroke="#1a1a18" stroke-width="2"/>
+  
+  <!-- Fire at bottom -->
+  <polygon points="290,360 270,390 280,395 295,375 310,395 320,390" fill="#ea580c"/>
+  <polygon points="295,365 280,385 290,390 300,380 310,390 320,385" fill="#fbbf24"/>
+  <text x="300" y="395" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" fill="#9a3412">heat source</text>
+  
+  <!-- Fractions (top to bottom = cool to hot, short to long) -->
+  <line x1="180" y1="70" x2="420" y2="70" stroke="#1a1a18" stroke-width="1" stroke-dasharray="4,2"/>
+  <line x1="180" y1="120" x2="420" y2="120" stroke="#1a1a18" stroke-width="1" stroke-dasharray="4,2"/>
+  <line x1="180" y1="170" x2="420" y2="170" stroke="#1a1a18" stroke-width="1" stroke-dasharray="4,2"/>
+  <line x1="180" y1="220" x2="420" y2="220" stroke="#1a1a18" stroke-width="1" stroke-dasharray="4,2"/>
+  <line x1="180" y1="270" x2="420" y2="270" stroke="#1a1a18" stroke-width="1" stroke-dasharray="4,2"/>
+  <line x1="180" y1="320" x2="420" y2="320" stroke="#1a1a18" stroke-width="1" stroke-dasharray="4,2"/>
+  
+  <!-- Pipes pointing right -->
+  <line x1="420" y1="50" x2="445" y2="50" stroke="#1a1a18" stroke-width="2"/>
+  <line x1="420" y1="95" x2="445" y2="95" stroke="#1a1a18" stroke-width="2"/>
+  <line x1="420" y1="145" x2="445" y2="145" stroke="#1a1a18" stroke-width="2"/>
+  <line x1="420" y1="195" x2="445" y2="195" stroke="#1a1a18" stroke-width="2"/>
+  <line x1="420" y1="245" x2="445" y2="245" stroke="#1a1a18" stroke-width="2"/>
+  <line x1="420" y1="295" x2="445" y2="295" stroke="#1a1a18" stroke-width="2"/>
+  
+  <!-- Labels right -->
+  <text x="450" y="54" font-family="DM Sans,sans-serif" font-size="11" fill="#1a1a18" font-weight="600">Petroleum gases</text>
+  <text x="450" y="65" font-family="DM Sans,sans-serif" font-size="9" fill="#5a584f">C₁−C₄  (&lt; 40 °C)</text>
+  
+  <text x="450" y="99" font-family="DM Sans,sans-serif" font-size="11" fill="#1a1a18" font-weight="600">Gasoline</text>
+  <text x="450" y="110" font-family="DM Sans,sans-serif" font-size="9" fill="#5a584f">C₅−C₁₂  (40-200 °C)</text>
+  
+  <text x="450" y="149" font-family="DM Sans,sans-serif" font-size="11" fill="#1a1a18" font-weight="600">Kerosene</text>
+  <text x="450" y="160" font-family="DM Sans,sans-serif" font-size="9" fill="#5a584f">C₁₂−C₁₆  (175-275 °C)</text>
+  
+  <text x="450" y="199" font-family="DM Sans,sans-serif" font-size="11" fill="#1a1a18" font-weight="600">Fuel oil</text>
+  <text x="450" y="210" font-family="DM Sans,sans-serif" font-size="9" fill="#5a584f">C₁₅−C₁₈  (250-400 °C)</text>
+  
+  <text x="450" y="249" font-family="DM Sans,sans-serif" font-size="11" fill="#1a1a18" font-weight="600">Lubricants</text>
+  <text x="450" y="260" font-family="DM Sans,sans-serif" font-size="9" fill="#5a584f">C₁₇+  (&gt; 300 °C)</text>
+  
+  <text x="450" y="299" font-family="DM Sans,sans-serif" font-size="11" fill="#1a1a18" font-weight="600">Residue</text>
+  <text x="450" y="310" font-family="DM Sans,sans-serif" font-size="9" fill="#5a584f">C₂₀+  (&gt; 350 °C)</text>
+  
+  <!-- Labels left -->
+  <text x="170" y="54" text-anchor="end" font-family="DM Sans,sans-serif" font-size="11" fill="#16a34a" font-weight="700">↑ Cool</text>
+  <text x="170" y="68" text-anchor="end" font-family="DM Sans,sans-serif" font-size="10" fill="#16a34a">short chains</text>
+  <text x="170" y="80" text-anchor="end" font-family="DM Sans,sans-serif" font-size="10" fill="#16a34a">low BP</text>
+  
+  <text x="170" y="320" text-anchor="end" font-family="DM Sans,sans-serif" font-size="11" fill="#dc2626" font-weight="700">↓ Hot</text>
+  <text x="170" y="334" text-anchor="end" font-family="DM Sans,sans-serif" font-size="10" fill="#dc2626">long chains</text>
+  <text x="170" y="346" text-anchor="end" font-family="DM Sans,sans-serif" font-size="10" fill="#dc2626">high BP</text>
+</svg>
+<div class="caption">Fractional distillation column: lighter, lower-BP fractions exit at the top, heavier fractions at the bottom</div>
+</div>
+
+<h3 class="section-title">Hydrocarbon Cracking</h3>
+
+<div class="concept-card highlight">
+<strong>Cracking</strong> is the process of breaking down <strong>long-chain alkanes into smaller alkane and alkene molecules</strong>. This is necessary because there's high demand for short-chain hydrocarbons (used in fuels) but supply naturally favors longer chains.
+</div>
+
+<div class="comparison">
+  <div class="side left">
+    <h5>Shorter Hydrocarbons</h5>
+    <ul>
+      <li>Lower boiling point</li>
+      <li>More volatile</li>
+      <li>Easy to ignite</li>
+      <li>Used in fuels (gasoline, etc.)</li>
+    </ul>
+  </div>
+  <div class="side right">
+    <h5>Longer Hydrocarbons</h5>
+    <ul>
+      <li>Higher boiling point</li>
+      <li>Hard to use as fuel</li>
+      <li>Hard to ignite</li>
+      <li>Less in demand</li>
+    </ul>
+  </div>
+</div>
+
+<div class="reaction-box">
+<div class="label">Cracking Examples (Dodecane, C₁₂H₂₆)</div>
+C₁₂H₂₆ → C₈H₁₈ + C₄H₈<br>
+dodecane → octane + butene<br><br>
+C₁₂H₂₆ → C₁₀H₂₂ + C₂H₄<br>
+dodecane → decane + ethene
+</div>
+
+<div class="key-point red"><div class="dot"></div><div>Cracking always produces <strong>one alkane + one alkene</strong> from a longer alkane.</div></div>
+<div class="key-point red"><div class="dot"></div><div>The alkanes are used for <strong>fuels</strong>; the alkenes are used to <strong>manufacture plastics</strong>.</div></div>
+<div class="key-point red"><div class="dot"></div><div>Two types of cracking: <strong>thermal</strong> (heat) and <strong>catalytic</strong> (using a catalyst).</div></div>
+
+<div class="qa-section">
+<h4>✅ Practice Questions</h4>
+
+<div class="qa">
+<div class="qa-q">During fractional distillation, hydrocarbons are separated according to their...</div>
+<div class="qa-a">
+<strong>Boiling points.</strong> Different fractions condense at different heights in the column based on their BP, which depends on chain length and IMF strength.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">In terms of intermolecular forces, explain the relationship between hydrocarbon chain length and boiling point.</div>
+<div class="qa-a">
+When hydrocarbon chains are <strong>longer</strong>, there are stronger London dispersion forces (more electrons, more contact area). Stronger IMF means more energy is needed to separate molecules, so the <strong>boiling point is higher</strong>. When chains are <strong>shorter</strong>, IMF is weaker, less energy is needed, and BP is lower.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">Write a balanced equation for the cracking of octane (C₈H₁₈).</div>
+<div class="qa-a">
+One possible answer: <strong>C₈H₁₈ → C₆H₁₄ + C₂H₄</strong> (octane → hexane + ethene). Many other valid splits exist, as long as you produce one alkane + one alkene whose carbons sum to 8 and the formulas are balanced.
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ════════════════════════════════ UNIT 7 ════════════════════════════════ -->
+<div class="unit" id="u7">
+<div class="unit-header u-purple"><span class="icon">🧪</span> Unit 7: Functional Groups (Reference Table R)</div>
+
+<h3 class="section-title">What is a Functional Group?</h3>
+
+<div class="concept-card highlight">
+A <strong>functional group</strong> is a collection of atoms in an organic molecule that gives the molecule specific chemical characteristics and reactivity. The <strong>"R"</strong> in functional group formulas represents the rest of the molecule (any hydrocarbon chain).
+</div>
+
+<h3 class="section-title">The 9 Functional Groups You Need to Know</h3>
+
+<table class="data-table">
+<thead><tr><th>Class</th><th>Functional Group</th><th>Suffix / Naming</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td><strong>Halide</strong></td><td>−F, −Cl, −Br, −I</td><td>Prefix: fluoro-, chloro-, bromo-, iodo-</td><td>2-chloropropane</td></tr>
+<tr><td><strong>Alcohol</strong></td><td>−OH (hydroxyl)</td><td>Replace -e with <strong>-ol</strong></td><td>1-propanol</td></tr>
+<tr><td><strong>Aldehyde</strong></td><td>terminal C=O with H</td><td>Replace -e with <strong>-al</strong></td><td>propanal</td></tr>
+<tr><td><strong>Ketone</strong></td><td>internal C=O</td><td>Replace -e with <strong>-one</strong></td><td>2-pentanone</td></tr>
+<tr><td><strong>Organic acid</strong></td><td>−COOH (terminal)</td><td>Replace -e with <strong>-oic acid</strong></td><td>propanoic acid</td></tr>
+<tr><td><strong>Ether</strong></td><td>R−O−R'</td><td>Two alkyl names + "ether"</td><td>methyl ethyl ether</td></tr>
+<tr><td><strong>Ester</strong></td><td>R−COO−R'</td><td>Alkyl + alkanoate</td><td>methyl propanoate</td></tr>
+<tr><td><strong>Amine</strong></td><td>−NH<sub>2</sub></td><td>Replace -e with <strong>-amine</strong></td><td>1-propanamine</td></tr>
+<tr><td><strong>Amide</strong></td><td>−CONH<sub>2</sub> (terminal)</td><td>Replace -e with <strong>-amide</strong></td><td>propanamide</td></tr>
+</tbody>
+</table>
+
+<h3 class="section-title">Halides (Halocarbons)</h3>
+
+<div class="concept-card">
+Contain a halogen (F, Cl, Br, I). General formula: <strong>R−X</strong> (where X is any halogen).<br>
+Named with prefixes: <strong>fluoro-, chloro-, bromo-, iodo-</strong>. Use position numbers and Greek prefixes for multiples.
+</div>
+
+<h3 class="section-title">Alcohols (-OH)</h3>
+
+<div class="concept-card">
+Contain a <strong>hydroxyl (-OH)</strong> group on a carbon chain. General formula: <strong>R−OH</strong>.<br>
+Suffix: <strong>-ol</strong>. Use a number to specify which carbon has the -OH if multiple positions are possible.
+</div>
+
+<table class="data-table">
+<thead><tr><th>Name</th><th>Description</th></tr></thead>
+<tbody>
+<tr><td>1-pentanol</td><td>5-carbon chain, -OH on C1</td></tr>
+<tr><td>2-pentanol</td><td>5-carbon chain, -OH on C2</td></tr>
+<tr><td>3-pentanol</td><td>5-carbon chain, -OH on C3</td></tr>
+<tr><td>1,2-pentandiol</td><td>5-carbon chain, two -OH groups (on C1 and C2)</td></tr>
+</tbody>
+</table>
+
+<div class="memory-aid">
+<div class="tag">🧠 Naming Polyols</div>
+"-diol" = 2 hydroxyl groups · "-triol" = 3 hydroxyl groups · "-tetraol" = 4 hydroxyl groups
+</div>
+
+<h3 class="section-title">Aldehydes (terminal C=O with H)</h3>
+
+<div class="concept-card">
+Contain a <strong>terminal carbonyl group</strong> (C=O at the END of the chain) bonded to a hydrogen. General formula: <strong>R−CHO</strong>.<br>
+Suffix: <strong>-al</strong>. Examples: methanal, propanal, hexanal.
+</div>
+
+<h3 class="section-title">Ketones (internal C=O)</h3>
+
+<div class="concept-card">
+Contain an <strong>internal (non-terminal) carbonyl group</strong>. General formula: <strong>R−CO−R'</strong>.<br>
+Suffix: <strong>-one</strong>. Examples: 2-pentanone, 2-hexanone.
+</div>
+
+<div class="memory-aid">
+<div class="tag">🧠 Aldehyde vs. Ketone</div>
+Both have a <strong>C=O (carbonyl)</strong>. The difference is location:<br>
+<strong>Aldehyde</strong> → carbonyl at the <strong>end</strong> (terminal). Always with at least one H on the carbonyl carbon.<br>
+<strong>Ketone</strong> → carbonyl in the <strong>middle</strong> (internal). Two R groups on the carbonyl carbon.
+</div>
+
+<h3 class="section-title">Organic Acids (-COOH)</h3>
+
+<div class="concept-card">
+Contain the <strong>carboxylic acid group (-COOH)</strong>, which is ALWAYS <strong>terminal</strong> (at the end of the chain).<br>
+Suffix: <strong>-oic acid</strong>. Examples: methanoic acid, ethanoic acid (vinegar!), propanoic acid.
+</div>
+
+<h3 class="section-title">Ethers (R−O−R')</h3>
+
+<div class="concept-card">
+Two alkyl radicals connected by an <strong>oxygen bridge</strong>. General formula: <strong>R−O−R'</strong>.<br>
+Naming: list each alkyl group + "ether" (shorter alkyl group first). If both alkyl groups are the same, use "di-" prefix.
+</div>
+
+<table class="data-table">
+<thead><tr><th>Name</th><th>Structure (basic idea)</th></tr></thead>
+<tbody>
+<tr><td>methyl ethyl ether</td><td>CH<sub>3</sub>−O−CH<sub>2</sub>CH<sub>3</sub></td></tr>
+<tr><td>diethyl ether</td><td>CH<sub>3</sub>CH<sub>2</sub>−O−CH<sub>2</sub>CH<sub>3</sub></td></tr>
+<tr><td>ethyl butyl ether</td><td>CH<sub>3</sub>CH<sub>2</sub>−O−CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub></td></tr>
+</tbody>
+</table>
+
+<h3 class="section-title">Esters (R−COO−R')</h3>
+
+<div class="concept-card">
+Contain ONE oxygen in the middle of the carbon chain AND a second oxygen as part of a carbonyl group. General formula: <strong>R−COO−R'</strong>.<br>
+Naming: name the alkyl group <strong>singly bonded to oxygen first</strong>, then the alkyl group with the double-bonded oxygen, changing its suffix to <strong>-oate</strong>.
+</div>
+
+<div class="memory-aid">
+<div class="tag">🧠 Two Oxygens, One Letter Difference</div>
+"e<strong>S</strong>ter" has plural oxygen<strong>S</strong> (2)! Esters typically smell pleasant: wintergreen, banana, pineapple, pear. Helpful for distinguishing esters from ethers (one oxygen).
+</div>
+
+<h3 class="section-title">Amines (-NH<sub>2</sub>)</h3>
+
+<div class="concept-card">
+Contain an <strong>-NH<sub>2</sub></strong> group (the nitrogen has 3 bonds: 1 to the carbon chain, 2 to H). General formula: R−NH<sub>2</sub> or R−N(H)−R' or R−N(R')(R'').<br>
+Suffix: <strong>-amine</strong>. Use a position number for 3+ carbon molecules.
+</div>
+
+<h3 class="section-title">Amides (-CONH<sub>2</sub>)</h3>
+
+<div class="concept-card">
+Contain a <strong>terminal -CONH<sub>2</sub></strong> group (carbonyl + amine combined at the end of the chain). General formula: R−CONH<sub>2</sub>.<br>
+Suffix: <strong>-amide</strong>. Examples: methanamide, propanamide.
+</div>
+
+<div class="qa-section">
+<h4>✅ Practice Questions</h4>
+
+<div class="qa">
+<div class="qa-q">Methanal is the IUPAC name for an...</div>
+<div class="qa-a">
+<strong>Aldehyde.</strong> The "-al" suffix tells you it's an aldehyde. Methanal has the structure HCHO (also known as formaldehyde).
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">Which compound is an organic acid: CH₃OH, CH₃OCH₃, CH₃COOCH₃, or CH₃COOH?</div>
+<div class="qa-a">
+<strong>CH₃COOH</strong> (ethanoic acid). The "-COOH" group is the carboxylic acid functional group. The others are alcohol, ether, and ester respectively.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">Which is the structural formula of a dihydroxy alcohol?</div>
+<div class="qa-a">
+A dihydroxy alcohol has <strong>2 hydroxyl (-OH) groups</strong>. Look for a structure with two -OH groups attached to two different carbons. Example: H−C(H)(OH)−C(H)(OH)−H is 1,2-ethandiol.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">Which compound is a dihydroxy alcohol: C₃H₅(OH)₃, C₂H₄(OH)₂, Al(OH)₃, or Ca(OH)₂?</div>
+<div class="qa-a">
+<strong>C₂H₄(OH)₂</strong>. This has 2 -OH groups on a 2-carbon backbone (1,2-ethandiol). C₃H₅(OH)₃ is a TRIhydroxy (glycerol). Al(OH)₃ and Ca(OH)₂ are inorganic bases, not organic alcohols.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">What is the total number of -OH groups in a molecule of glycerol?</div>
+<div class="qa-a">
+<strong>3.</strong> Glycerol is 1,2,3-propantriol, a trihydroxy alcohol on a 3-carbon backbone.
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ════════════════════════════════ UNIT 8 ════════════════════════════════ -->
+<div class="unit" id="u8">
+<div class="unit-header u-blue"><span class="icon">🍶</span> Unit 8: Classifying Alcohols</div>
+
+<h3 class="section-title">Two Ways to Classify Alcohols</h3>
+
+<div class="comparison">
+  <div class="side left">
+    <h5>Way #1: Number of -OH Groups</h5>
+    <ul>
+      <li><strong>Monohydroxy</strong> = 1 -OH</li>
+      <li><strong>Dihydroxy</strong> = 2 -OH</li>
+      <li><strong>Trihydroxy</strong> = 3 -OH</li>
+    </ul>
+  </div>
+  <div class="side right">
+    <h5>Way #2: Carbons on the C-OH</h5>
+    <ul>
+      <li><strong>Primary (1°)</strong> = 1 R group on carbon</li>
+      <li><strong>Secondary (2°)</strong> = 2 R groups</li>
+      <li><strong>Tertiary (3°)</strong> = 3 R groups</li>
+    </ul>
+  </div>
+</div>
+
+<h3 class="section-title">Way #1: Counting -OH Groups</h3>
+
+<table class="data-table">
+<thead><tr><th>Type</th><th>Number of -OH</th><th>Examples</th></tr></thead>
+<tbody>
+<tr><td><strong>Monohydroxy</strong></td><td>1</td><td>methanol, ethanol, 2-propanol</td></tr>
+<tr><td><strong>Dihydroxy</strong></td><td>2</td><td>1,2-ethandiol, 1,4-butandiol</td></tr>
+<tr><td><strong>Trihydroxy</strong></td><td>3</td><td>1,2,3-propantriol (<strong>glycerol/glycerin</strong>), 1,3,5-hexantriol</td></tr>
+</tbody>
+</table>
+
+<h3 class="section-title">Way #2: Primary, Secondary, Tertiary</h3>
+
+<div class="concept-card highlight">
+Look at the <strong>carbon that has the -OH attached</strong>. Count how many <strong>OTHER carbons</strong> are bonded to it. That number tells you the classification.
+</div>
+
+<div class="diagram-box">
+<svg viewBox="0 0 700 280" style="max-width:680px">
+  <!-- Primary -->
+  <rect x="20" y="20" width="200" height="240" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="120" y="48" text-anchor="middle" font-family="Instrument Serif,serif" font-size="20" fill="#1e40af">Primary (1°)</text>
+  <text x="120" y="68" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#1e40af">1 R group on the C-OH</text>
+  
+  <text x="120" y="120" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="14" fill="#0f172a">H</text>
+  <text x="120" y="135" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="14" fill="#0f172a">|</text>
+  <text x="120" y="155" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="14" fill="#0f172a">R − C − OH</text>
+  <text x="120" y="170" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="14" fill="#0f172a">|</text>
+  <text x="120" y="185" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="14" fill="#0f172a">H</text>
+  
+  <text x="120" y="220" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#1e40af" font-style="italic">Example: 1-pentanol</text>
+  <text x="120" y="240" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#1e40af">1 carbon attached</text>
+  
+  <!-- Secondary -->
+  <rect x="240" y="20" width="200" height="240" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="340" y="48" text-anchor="middle" font-family="Instrument Serif,serif" font-size="20" fill="#9a3412">Secondary (2°)</text>
+  <text x="340" y="68" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#9a3412">2 R groups on the C-OH</text>
+  
+  <text x="340" y="120" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="14" fill="#0f172a">R</text>
+  <text x="340" y="135" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="14" fill="#0f172a">|</text>
+  <text x="340" y="155" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="14" fill="#0f172a">R − C − OH</text>
+  <text x="340" y="170" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="14" fill="#0f172a">|</text>
+  <text x="340" y="185" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="14" fill="#0f172a">H</text>
+  
+  <text x="340" y="220" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#9a3412" font-style="italic">Example: 2-pentanol</text>
+  <text x="340" y="240" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#9a3412">2 carbons attached</text>
+  
+  <!-- Tertiary -->
+  <rect x="460" y="20" width="200" height="240" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="560" y="48" text-anchor="middle" font-family="Instrument Serif,serif" font-size="20" fill="#5b21b6">Tertiary (3°)</text>
+  <text x="560" y="68" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#5b21b6">3 R groups on the C-OH</text>
+  
+  <text x="560" y="120" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="14" fill="#0f172a">R</text>
+  <text x="560" y="135" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="14" fill="#0f172a">|</text>
+  <text x="560" y="155" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="14" fill="#0f172a">R − C − OH</text>
+  <text x="560" y="170" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="14" fill="#0f172a">|</text>
+  <text x="560" y="185" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="14" fill="#0f172a">R</text>
+  
+  <text x="560" y="220" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#5b21b6" font-style="italic">Example: 2-methyl-2-propanol</text>
+  <text x="560" y="240" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#5b21b6">3 carbons attached</text>
+</svg>
+<div class="caption">Classifying alcohols by counting R-groups on the carbon attached to -OH</div>
+</div>
+
+<div class="memory-aid">
+<div class="tag">🧠 Quick Identification</div>
+Look at the <strong>carbon</strong> that holds the <strong>-OH</strong>. Count its <strong>neighboring carbons</strong>:<br>
+1 neighbor = <strong>primary</strong> · 2 neighbors = <strong>secondary</strong> · 3 neighbors = <strong>tertiary</strong>
+</div>
+
+<div class="qa-section">
+<h4>✅ Practice Questions</h4>
+
+<div class="qa">
+<div class="qa-q">When the name of an alcohol is derived from the corresponding alkane, the final "-e" of the alkane is replaced with...</div>
+<div class="qa-a">
+<strong>"-ol".</strong> Example: ethane → ethanol; pentane → 1-pentanol.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">To be classified as a tertiary alcohol, how many additional carbons must be bonded to the carbon holding the -OH?</div>
+<div class="qa-a">
+<strong>3.</strong> Tertiary = three R groups on the C-OH carbon. Primary = 1, Secondary = 2, Tertiary = 3.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">All of these can be classified as: 1-propanol, 2-butanol, 2-methyl-2-propanol... what's the common classification?</div>
+<div class="qa-a">
+<strong>Monohydroxy alcohols.</strong> Each one has only ONE -OH group, regardless of whether they're primary, secondary, or tertiary.
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ════════════════════════════════ UNIT 9 ════════════════════════════════ -->
+<div class="unit" id="u9">
+<div class="unit-header u-green"><span class="icon">⚡</span> Unit 9: Organic Reactions</div>
+
+<h3 class="section-title">Overview: 7 Reaction Types</h3>
+
+<table class="data-table">
+<thead><tr><th>Reaction</th><th>General Formula</th><th>Key Identifier</th></tr></thead>
+<tbody>
+<tr><td><strong>Combustion</strong></td><td>hydrocarbon + O<sub>2</sub> → CO<sub>2</sub> + H<sub>2</sub>O</td><td>Burning with oxygen</td></tr>
+<tr><td><strong>Substitution</strong></td><td>alkane + halogen → halocarbon + HX</td><td>Saturated reactant + halogen</td></tr>
+<tr><td><strong>Addition</strong></td><td>alkene/alkyne + halogen → halide</td><td>Unsaturated reactant; ONE product</td></tr>
+<tr><td><strong>Esterification</strong></td><td>organic acid + alcohol → ester + H<sub>2</sub>O</td><td>Acid + alcohol, makes pleasant smells</td></tr>
+<tr><td><strong>Polymerization</strong></td><td>n monomers → polymer</td><td>Many small molecules → one giant chain</td></tr>
+<tr><td><strong>Fermentation</strong></td><td>sugar → ethanol + CO<sub>2</sub></td><td>Yeast/zymase; produces alcohol</td></tr>
+<tr><td><strong>Saponification</strong></td><td>fat + strong base → glycerol + soap</td><td>Makes soap from fats</td></tr>
+</tbody>
+</table>
+
+<!-- ━━━━━━━━━━━━━━━━ COMBUSTION ━━━━━━━━━━━━━━━━ -->
+<h3 class="section-title">1. Combustion 🔥</h3>
+
+<div class="concept-card highlight">
+A hydrocarbon reacts with <strong>oxygen</strong> to produce <strong>carbon dioxide and water</strong>. Burning organic compounds with oxygen.
+</div>
+
+<div class="reaction-box">
+<div class="label">General Formula</div>
+hydrocarbon + O₂ → CO₂ + H₂O
+</div>
+
+<div class="reaction-box">
+<div class="label">Example: Combustion of Octane</div>
+2 C₈H₁₈ + 25 O₂ → 16 CO₂ + 18 H₂O
+</div>
+
+<div class="key-point red"><div class="dot"></div><div>Combustion is highly <strong>exothermic</strong>. This is why hydrocarbons are great fuels.</div></div>
+
+<!-- ━━━━━━━━━━━━━━━━ SUBSTITUTION ━━━━━━━━━━━━━━━━ -->
+<h3 class="section-title">2. Substitution (Saturated + Halogen) ⚡</h3>
+
+<div class="concept-card highlight">
+A <strong>saturated hydrocarbon (alkane)</strong> reacts with a halogen. ONE halogen atom replaces ONE hydrogen on the chain. <strong>One H gets replaced at a time.</strong>
+</div>
+
+<div class="reaction-box">
+<div class="label">General Formula</div>
+alkane + halogen → halocarbon + H(X)
+</div>
+
+<div class="memory-aid">
+<div class="tag">⚠️ Substitution = SATURATED reactant</div>
+The hydrogen that gets replaced reforms with the halogen as <strong>HX</strong> (a hydrogen halide gas). For example: H + F<sub>2</sub> → HF (hydrogen fluoride gas).
+</div>
+
+<div class="reaction-box">
+<div class="label">Example: Ethane + Fluorine</div>
+CH₃CH₃ + F₂ → CH₃CH₂F + HF<br>
+ethane + fluorine → fluoroethane + hydrogen fluoride
+</div>
+
+<div class="reaction-box">
+<div class="label">Example: Butane + Bromine</div>
+C₄H₁₀ + Br₂ → C₄H₉Br + HBr<br>
+butane + bromine → 1-bromobutane + hydrogen bromide
+</div>
+
+<!-- ━━━━━━━━━━━━━━━━ ADDITION ━━━━━━━━━━━━━━━━ -->
+<h3 class="section-title">3. Addition (Unsaturated + Halogen/H₂) ➕</h3>
+
+<div class="concept-card highlight">
+An <strong>unsaturated hydrocarbon (alkene/alkyne)</strong> reacts with a halogen or H<sub>2</sub>. The double or triple bond breaks, and the new atoms add at those positions. <strong>Only ONE product</strong> is formed.
+</div>
+
+<div class="reaction-box">
+<div class="label">General Formula</div>
+(alkene OR alkyne) + (halogen OR H₂) → (alkene OR alkane) halide
+</div>
+
+<div class="memory-aid">
+<div class="tag">⚠️ Addition = UNSATURATED reactant</div>
+There is always a <strong>one-degree decrease in saturation</strong>:<br>
+alkyne → alkene · alkene → alkane
+</div>
+
+<div class="reaction-box">
+<div class="label">Example: Ethene + Fluorine</div>
+C₂H₄ + F₂ → C₂H₄F₂<br>
+ethene + fluorine → 1,2-difluoroethane
+</div>
+
+<div class="reaction-box">
+<div class="label">Example: 1-Butyne + Bromine</div>
+C₄H₆ + Br₂ → C₄H₆Br₂<br>
+1-butyne + bromine → 1,1-dibromobutane
+</div>
+
+<h3 class="section-title">Substitution vs. Addition: Key Differences</h3>
+
+<div class="comparison">
+  <div class="side left">
+    <h5>Substitution</h5>
+    <ul>
+      <li>Saturated reactant (alkane)</li>
+      <li>H is replaced by halogen</li>
+      <li>TWO products (halide + HX gas)</li>
+      <li>Reactant + Br₂ → Halide + HBr</li>
+    </ul>
+  </div>
+  <div class="side right">
+    <h5>Addition</h5>
+    <ul>
+      <li>Unsaturated reactant (alkene/alkyne)</li>
+      <li>Multiple bond opens up</li>
+      <li>ONE product only</li>
+      <li>Reactant + Br₂ → Halide</li>
+    </ul>
+  </div>
+</div>
+
+<div class="memory-aid">
+<div class="tag">🧠 Decision Rule</div>
+<strong>Saturated</strong> (alkane) + halogen → <strong>SUBSTITUTION</strong> + HX byproduct.<br>
+<strong>Unsaturated</strong> (alkene/alkyne) + halogen → <strong>ADDITION</strong>, no byproduct.
+</div>
+
+<!-- ━━━━━━━━━━━━━━━━ ESTERIFICATION ━━━━━━━━━━━━━━━━ -->
+<h3 class="section-title">4. Esterification 🌸</h3>
+
+<div class="concept-card highlight">
+A <strong>dehydration synthesis</strong> reaction between an <strong>organic acid</strong> and an <strong>alcohol</strong>, where a water molecule is removed and an <strong>ester</strong> is formed. Esters often have pleasant fruit/floral smells.
+</div>
+
+<div class="reaction-box">
+<div class="label">General Formula</div>
+organic acid + alcohol → ester + water
+</div>
+
+<div class="reaction-box">
+<div class="label">Example 1</div>
+propanoic acid + methanol → methyl propanoate + H₂O
+</div>
+
+<div class="reaction-box">
+<div class="label">Example 2</div>
+ethanoic acid + 1-butanol → butyl ethanoate + H₂O
+</div>
+
+<div class="memory-aid">
+<div class="tag">🧠 Naming the Ester Product</div>
+The alcohol becomes the <strong>alkyl name (first word)</strong>; the acid becomes the <strong>-oate name (second word)</strong>. So "methanol + propanoic acid" → "methyl propanoate."
+</div>
+
+<!-- ━━━━━━━━━━━━━━━━ POLYMERIZATION ━━━━━━━━━━━━━━━━ -->
+<h3 class="section-title">5. Polymerization 🔗🔗🔗</h3>
+
+<div class="concept-card highlight">
+A <strong>polymer</strong> is a large molecule formed by the covalent bonding of repeating smaller molecules called <strong>monomers</strong>. Two types: <strong>addition</strong> and <strong>condensation</strong>.
+</div>
+
+<div class="comparison">
+  <div class="side left">
+    <h5>Addition Polymerization</h5>
+    <ul>
+      <li>Monomers must be <strong>unsaturated</strong></li>
+      <li>Double/triple bonds open up</li>
+      <li>No byproducts</li>
+      <li>Examples: PVC, polyethylene, Teflon</li>
+    </ul>
+  </div>
+  <div class="side right">
+    <h5>Condensation Polymerization</h5>
+    <ul>
+      <li>Monomers must contain O and/or H</li>
+      <li>Joined by <strong>dehydration synthesis</strong></li>
+      <li>Water (H<sub>2</sub>O) is the byproduct</li>
+      <li>Examples: polyester, nylon, proteins</li>
+    </ul>
+  </div>
+</div>
+
+<div class="reaction-box">
+<div class="label">Addition Polymerization Example</div>
+n C₂H₄ → −(C₂H₄)<sub>n</sub>−<br>
+n ethene molecules combine → polyethylene chain n units long
+</div>
+
+<div class="memory-aid">
+<div class="tag">🧠 Natural vs. Synthetic Polymers</div>
+<strong>Synthetic polymers:</strong> PVC, Teflon, polyester (man-made).<br>
+<strong>Natural polymers:</strong> cellulose, starch, proteins (in living things).
+</div>
+
+<!-- ━━━━━━━━━━━━━━━━ FERMENTATION ━━━━━━━━━━━━━━━━ -->
+<h3 class="section-title">6. Fermentation 🍞</h3>
+
+<div class="concept-card highlight">
+The <strong>decomposition of glucose or fructose</strong> into <strong>ethanol and carbon dioxide</strong>. Yeast and enzymes (like zymase) facilitate this process.
+</div>
+
+<div class="reaction-box">
+<div class="label">General Formula</div>
+sugar → ethanol + CO₂
+</div>
+
+<div class="reaction-box">
+<div class="label">Example: Fermentation of Glucose</div>
+C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂<br>
+glucose → ethanol + carbon dioxide
+</div>
+
+<!-- ━━━━━━━━━━━━━━━━ SAPONIFICATION ━━━━━━━━━━━━━━━━ -->
+<h3 class="section-title">7. Saponification 🧼</h3>
+
+<div class="concept-card highlight">
+The <strong>splitting of a fat by a strong base</strong> (like NaOH) to produce <strong>glycerol and soap molecules</strong>. Saponification is how soap is made.
+</div>
+
+<div class="reaction-box">
+<div class="label">General Formula</div>
+triglyceride (fat) + strong base → glycerol + crude soap<br>
+<span style="font-size:0.85em; color: #94a3b8">(glycerol = 1,2,3-propantriol)</span>
+</div>
+
+<div class="key-point green"><div class="dot"></div><div><strong>Soap is the salt of a fatty acid.</strong></div></div>
+<div class="key-point green"><div class="dot"></div><div>Triglycerides are <strong>3-carbon backbones</strong> with a fatty acid attached to each carbon.</div></div>
+<div class="key-point green"><div class="dot"></div><div>Saponification breaks the linkage between fatty acids and the carbon backbone, releasing glycerol and forming soap.</div></div>
+
+<h3 class="section-title">Master Reaction Identifier Table</h3>
+
+<table class="data-table">
+<thead><tr><th>What you see</th><th>It's probably...</th></tr></thead>
+<tbody>
+<tr><td>+ O<sub>2</sub> → CO<sub>2</sub> + H<sub>2</sub>O</td><td>Combustion</td></tr>
+<tr><td>Saturated alkane + halogen, two products with HX</td><td>Substitution</td></tr>
+<tr><td>Unsaturated + halogen/H<sub>2</sub>, ONE product</td><td>Addition</td></tr>
+<tr><td>Acid + alcohol → ester + water</td><td>Esterification</td></tr>
+<tr><td>Many monomers → big chain</td><td>Polymerization</td></tr>
+<tr><td>Sugar → alcohol + CO<sub>2</sub></td><td>Fermentation</td></tr>
+<tr><td>Fat + base → glycerol + soap</td><td>Saponification</td></tr>
+<tr><td>Two alcohols → ether + water</td><td>Etherification</td></tr>
+</tbody>
+</table>
+
+<div class="qa-section">
+<h4>✅ Practice Questions</h4>
+
+<div class="qa">
+<div class="qa-q">What type of reaction is: H–C=C–H + H₂ → H–CH₂–CH₂–H?</div>
+<div class="qa-a">
+<strong>Addition.</strong> An unsaturated hydrocarbon (ethene) became saturated (ethane) by adding hydrogen to the double bond. Only one product formed.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">In which type of reaction can an unsaturated hydrocarbon become saturated?</div>
+<div class="qa-a">
+<strong>Addition.</strong> Adding H₂ or a halogen across a double/triple bond reduces unsaturation by one degree.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">The products of complete combustion of a hydrocarbon are water and...</div>
+<div class="qa-a">
+<strong>Carbon dioxide.</strong> Hydrocarbon + O₂ → CO₂ + H₂O. (Incomplete combustion can also produce CO or carbon, but complete combustion always gives CO₂.)
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">Which compound will undergo SUBSTITUTION with bromine: C₃H₆, CH₄, C₄H₈, or C₂H₄?</div>
+<div class="qa-a">
+<strong>CH₄ (methane).</strong> Substitution requires a SATURATED reactant. CH₄ is the only alkane in the list (C₃H₆, C₄H₈, C₂H₄ are all alkenes that would undergo addition, not substitution).
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">What kind of reaction would produce 1,2-dichlorobutane from a hydrocarbon and Cl₂?</div>
+<div class="qa-a">
+<strong>Addition.</strong> The two chlorines are on adjacent carbons (1 and 2), which means they were added across a double bond. So the reactants are <strong>1-butene + Cl₂</strong>.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">What kind of reaction would produce 1,4-dichlorobutane?</div>
+<div class="qa-a">
+<strong>Substitution.</strong> The chlorines are on carbons 1 and 4 (not adjacent), so they replaced separate H's on a saturated alkane. Reactants: butane + Cl₂ (twice, since H's get replaced one at a time).
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">An alcohol and organic acid combine to form water and a sweet-smelling compound. This is...</div>
+<div class="qa-a">
+<strong>Esterification.</strong> Acid + alcohol → ester + water (dehydration synthesis). Esters are known for pleasant fruity/floral smells.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">Which equation represents an esterification reaction?<br>
+(a) C₅H₁₀ + H₂ → C₅H₁₂<br>
+(b) C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂<br>
+(c) C₃H₈ + Cl₂ → C₃H₇Cl + HCl<br>
+(d) HCOOH + CH₃OH → HCOOCH₃ + HOH</div>
+<div class="qa-a">
+<strong>(d).</strong> HCOOH is methanoic acid, CH₃OH is methanol → together they make methyl methanoate (an ester) + water. (a) is addition, (b) is fermentation, (c) is substitution.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">The chaining together of small molecules to form a large molecule is called...</div>
+<div class="qa-a">
+<strong>Polymerization.</strong> Monomers (small) become polymers (large).
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">What is a byproduct of saponification?</div>
+<div class="qa-a">
+<strong>Glycerol</strong> (also known as 1,2,3-propantriol). The other product is soap (the salt of a fatty acid).
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">The reaction that produces ethanol by the digestion of sugars by yeast is called...</div>
+<div class="qa-a">
+<strong>Fermentation.</strong> Yeast/zymase + glucose → ethanol + CO₂.
+</div>
+</div>
+
+<div class="qa">
+<div class="qa-q">Identify each reaction:<br>
+(a) C₂H₄ + Cl₂ → C₂H₄Cl₂<br>
+(b) CH₃OH + CH₃COOH → CH₃COOCH₃ + H₂O<br>
+(c) CH₄ + 2 O₂ → CO₂ + 2 H₂O<br>
+(d) C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂<br>
+(e) C₃H₈ + HBr → C₃H₇Br + H₂</div>
+<div class="qa-a">
+(a) <strong>Addition</strong> (unsaturated + halogen, one product)<br>
+(b) <strong>Esterification</strong> (alcohol + acid → ester + water)<br>
+(c) <strong>Combustion</strong> (+ O₂ → CO₂ + H₂O)<br>
+(d) <strong>Fermentation</strong> (sugar → ethanol + CO₂)<br>
+(e) <strong>Substitution</strong> (saturated alkane + halide, makes HX)
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ════════════════════════════════ UNIT 10 ════════════════════════════════ -->
+<div class="unit" id="u10">
+<div class="unit-header u-orange"><span class="icon">📋</span> Unit 10: Reference Tables Cheat Sheet</div>
+
+<h3 class="section-title">Table P: Organic Prefixes</h3>
+
+<table class="data-table">
+<thead><tr><th>Prefix</th><th># C</th><th>Prefix</th><th># C</th></tr></thead>
+<tbody>
+<tr><td>meth-</td><td>1</td><td>hex-</td><td>6</td></tr>
+<tr><td>eth-</td><td>2</td><td>hept-</td><td>7</td></tr>
+<tr><td>prop-</td><td>3</td><td>oct-</td><td>8</td></tr>
+<tr><td>but-</td><td>4</td><td>non-</td><td>9</td></tr>
+<tr><td>pent-</td><td>5</td><td>dec-</td><td>10</td></tr>
+</tbody>
+</table>
+
+<h3 class="section-title">Table Q: Homologous Series of Hydrocarbons</h3>
+
+<table class="data-table">
+<thead><tr><th>Series</th><th>General Formula</th><th>First Member</th><th>Saturation</th></tr></thead>
+<tbody>
+<tr><td>alkane</td><td class="mono">C<sub>n</sub>H<sub>2n+2</sub></td><td>methane (CH<sub>4</sub>)</td><td>saturated</td></tr>
+<tr><td>alkene</td><td class="mono">C<sub>n</sub>H<sub>2n</sub></td><td>ethene (C<sub>2</sub>H<sub>4</sub>)</td><td>unsaturated</td></tr>
+<tr><td>alkyne</td><td class="mono">C<sub>n</sub>H<sub>2n−2</sub></td><td>ethyne (C<sub>2</sub>H<sub>2</sub>)</td><td>unsaturated</td></tr>
+</tbody>
+</table>
+
+<h3 class="section-title">Table R: Functional Groups (Summary)</h3>
+
+<table class="data-table">
+<thead><tr><th>Class</th><th>Functional Group</th><th>Naming</th></tr></thead>
+<tbody>
+<tr><td>Halide</td><td>−X (F, Cl, Br, I)</td><td>Prefix: fluoro-/chloro-/bromo-/iodo-</td></tr>
+<tr><td>Alcohol</td><td>−OH</td><td>Suffix: -ol</td></tr>
+<tr><td>Ether</td><td>R−O−R'</td><td>"alkyl alkyl ether"</td></tr>
+<tr><td>Aldehyde</td><td>terminal −CHO</td><td>Suffix: -al</td></tr>
+<tr><td>Ketone</td><td>internal −C(=O)−</td><td>Suffix: -one</td></tr>
+<tr><td>Organic acid</td><td>terminal −COOH</td><td>Suffix: -oic acid</td></tr>
+<tr><td>Ester</td><td>R−COO−R'</td><td>"alkyl alkanoate"</td></tr>
+<tr><td>Amine</td><td>−N−</td><td>Suffix: -amine</td></tr>
+<tr><td>Amide</td><td>terminal −CONH<sub>2</sub></td><td>Suffix: -amide</td></tr>
+</tbody>
+</table>
+
+<h3 class="section-title">All 7 Reaction Types At-a-Glance</h3>
+
+<table class="data-table">
+<thead><tr><th>Reaction</th><th>Reactants</th><th>Products</th><th>Tip</th></tr></thead>
+<tbody>
+<tr><td>Combustion</td><td>HC + O<sub>2</sub></td><td>CO<sub>2</sub> + H<sub>2</sub>O</td><td>Burning fuel</td></tr>
+<tr><td>Substitution</td><td>SATURATED + halogen</td><td>halide + HX</td><td>H replaced one at a time</td></tr>
+<tr><td>Addition</td><td>UNSATURATED + (halogen/H<sub>2</sub>)</td><td>ONE halide</td><td>Saturation drops by 1</td></tr>
+<tr><td>Esterification</td><td>acid + alcohol</td><td>ester + H<sub>2</sub>O</td><td>Smells nice!</td></tr>
+<tr><td>Polymerization</td><td>n monomers</td><td>polymer</td><td>Addition or condensation type</td></tr>
+<tr><td>Fermentation</td><td>sugar (+yeast)</td><td>ethanol + CO<sub>2</sub></td><td>Brewing!</td></tr>
+<tr><td>Saponification</td><td>fat + strong base</td><td>glycerol + soap</td><td>Splits the fat</td></tr>
+</tbody>
+</table>
+
+<h3 class="section-title">Last-Minute Memory Aids</h3>
+
+<div class="memory-aid">
+<div class="tag">🎯 Top 10 Things to Remember</div>
+<ol style="margin-left: 18px; margin-top: 6px;">
+<li><strong>HONC-1234</strong>: H=1 bond, O=2, N=3, C=4</li>
+<li>Organic = carbon containing (except CO, CO<sub>2</sub>, CO<sub>3</sub><sup>2-</sup>)</li>
+<li>Hydrocarbons = ONLY C and H</li>
+<li>Saturated = all single bonds (alkanes only)</li>
+<li>"e<strong>S</strong>ter" has plural oxygen<strong>S</strong> (2)</li>
+<li>Substitution = SATURATED + halogen, makes HX</li>
+<li>Addition = UNSATURATED + halogen, ONE product</li>
+<li>Esterification = acid + alcohol → ester + water (dehydration)</li>
+<li>Fermentation: glucose → 2 ethanol + 2 CO<sub>2</sub></li>
+<li>Saponification = fat + base → glycerol + soap</li>
+</ol>
+</div>
+
+<div class="memory-aid">
+<div class="tag">⚠️ Common Trap Questions</div>
+<strong>"Methene" doesn't exist:</strong> 1 carbon can't double bond with itself.<br>
+<strong>"Methyne" doesn't exist:</strong> Same reason; needs at least 2 carbons.<br>
+<strong>"3-heptane" doesn't exist:</strong> No multiple bond, so no position number needed.<br>
+<strong>Glycerol = 1,2,3-propantriol</strong> (3 -OH groups on a 3-carbon backbone).<br>
+<strong>Vinegar = ethanoic acid</strong> (acetic acid).<br>
+<strong>Wood alcohol = methanol; grain alcohol = ethanol.</strong>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+Good luck on your Regents Exam, Alex! 🧪 <br>
+Click any "Show Answer" button to reveal practice question answers. <br>
+Print this page for an offline study guide (all answers will be visible).
+</footer>
+
+<script>
+renderMathInElement(document.body, {
+  delimiters: [
+    {left: "$$", right: "$$", display: true},
+    {left: "$", right: "$", display: false}
+  ],
+  throwOnError: false
+});
+document.querySelectorAll('.qa-q').forEach(q => {
+  q.addEventListener('click', () => q.parentElement.classList.toggle('open'));
+});
+</script>
+</body>
+</html>
